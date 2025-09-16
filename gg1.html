@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Restaurant Gallery</title>
+	<link rel="stylesheet" type="text/css" href="fstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<style>
+	 /* Basic Styles for the Page */
+	 body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #faf6f6;
+            color: #333;
+        }
+
+        /* Navigation Bar Styles */
+         
+       
+        .navbar {
+            display: flex;
+            justify-content: flex-end;
+            background-color: rgba(248, 148, 18, 0.877); 
+            backdrop-filter: blur(1px);
+             -webkit-backdrop-filter: blur(10px); 
+            position: fixed; 
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000; 
+            padding: 10px 20px; /* Padding for navbar */
+            align-items: center;
+            height: 70px;
+ 
+}
+       
+        nav a {
+            color: rgb(12, 0, 0);
+            padding: 10px 20px;
+            text-decoration: none;
+            text-align: right;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: #f57f17;
+            color: black;
+        }
+		 /* Navigation Buttons */
+		 .prev, .next {
+            cursor: pointer;
+            position: fixed;
+            top: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: rgb(192, 67, 67);
+            font-size: 18px;
+            border: none;
+            border-radius: 3px;
+            user-select: none;
+        }
+
+        .prev {
+            left: 0;
+        }
+
+        .next {
+            right: 0;
+        }
+        .book-table {
+    background-color: #f8f4f0; 
+    color: black; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    transition: background-color 0.3s; 
+    align-items: flex-end;
+}
+
+.book-table:hover {
+    background-color: #d45d00; 
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 20px;
+}
+.gallery h1{
+	color: #f57f17;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.item h1{
+
+text-align: center;
+font-family: 'Gill Sans', cursive;
+}
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+.gallery-item img {
+    width: 100%;
+    height: 400px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+    animation: shake 0.5s; 
+}
+
+/* Keyframes for shaking effect */
+@keyframes shake {
+    0% { transform: translate(0); }
+    25% { transform: translate(-5px, 0); }
+    50% { transform: translate(5px, 0); }
+    75% { transform: translate(-5px, 0); }
+    100% { transform: translate(0); }
+}
+
+
+</style>
+<body>
+     <!-- Navigation Bar -->
+     <nav class="navbar">
+         <a href="1.html">Home</a>
+         <a href="menu section.html">Menu</a>
+         <a href="about us.html">About Us</a>
+         <a href="contact.html">Contact</a>
+         <a href= "gg1.html">Gallery</a>
+     <a href="book a table page.html" class="book-table">Book a Table</a>
+     
+     </nav>
+
+</nav><br><br><br><br>
+	<section class="item ">
+  <h1>Let's take a look </h1>
+		<div class="gallery">
+			<div class="gallery-item">
+				<img src="photos/ra3.jpg"alt="Restaurant Image">
+			</div>
+			<div class="gallery-item">
+				<img src="photos/about us1.jpeg" alt="Restaurant Image">
+			</div>
+			<div class="gallery-item">
+				<img src="photos/ra4.jpg"alt="Restaurant Image">
+			</div>
+			<div class="gallery-item">
+				<img src="photos/ra2.jpg" alt="Restaurant Image">
+			</div>
+			<div class="gallery-item">
+				<img src="photos/ra8.jpg" alt="Restaurant Image">
+			</div>
+			<div class="gallery-item">
+				<img src="photos/ra1.jpg" alt="Restaurant Image">
+			</div>
+            
+            <div class="gallery-item">
+				<img src="photos/ambi8.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos/ambi4.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos/ambi1.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos/ambi2.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\ambi6.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\ambi7.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\5.avif" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\6.avif" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\about us2.webp" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\ra8.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\ra7.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\ra5.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\ambi5.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\out1.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\out3.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\out4.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\gg.jpg" alt="Restaurant Image">
+			</div>
+            <div class="gallery-item">
+				<img src="photos\out5.jpg" alt="Restaurant Image">
+			</div>
+		</div>
+	</div>
+	</section>
+      <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <div class="column">
+                <h4>Restaurant</h4>
+                <ul>
+                    <li><a href="1.html">Home</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="termsandconditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="our team.html">Our Team</a></li>
+                    <li><a href="book a table page.html">Book a table</a></li>
+                    <li><a href="#">Special offers</a></li>
+                    <li><a href="about us.html">Our story</a></li>
+                </ul>
+            </div>
+        <div class="column">
+            <h4>Contact us</h4>
+            <ul>
+                <li>9307977206</li>
+                <li>kirandeep93079@gmail.com</li>
+     </ul>
+        </div>
+        </div>
+    
+    <div class="footer-bottom">
+        <div class="connect">
+            <h4>Connect with Us</h4>
+            <div class="social-icons">
+                <a href="https://www.facebook.com" target="_blank">
+                    <span><i class="fab fa-facebook" style="font-size: 40px; color: #1877F2;background-color: white; border-radius: 50%;"></i></span></a>
+                    
+                    <a href="https://www.instagram.com">
+                    <span><i class="fab fa-instagram"style="font-size: 40px; color: #E1306C; background-color: white;"></i></span></a>
+                    <a href="https://wa.me/1234567890" target="_blank">
+                    <span><i class="fab fa-whatsapp" style="font-size: 40px; color: #25D366;background-color: white; border-radius: 50%;"></i></span></a>
+                </div>
+            </div>
+            <p>© 2020- 2025 the four forks.in. All Rights Reserved</p>
+        </div>
+    </footer>
+    
+
+</body>
+
+</html>

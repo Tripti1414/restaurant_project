@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Restaurant Name</title>
+  <link rel="stylesheet" href="fstyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+  <style>
+    /* Basic Styles for the Page */
+    body {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        margin: 0;
+        padding: 0;
+        background-color: white;
+        color: #333;
+    }
+
+    /* Navigation Bar Styles */
+     
+   
+    .navbar {
+        display: flex;
+        justify-content: flex-end;
+        background-color: rgba(248, 148, 18, 0.877); 
+        backdrop-filter: blur(1px);
+         -webkit-backdrop-filter: blur(10px); 
+        position: fixed; 
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000; /*  above other elements */
+        padding: 10px 20px; /* Padding for navbar */
+        align-items: center;
+        height: 95px;
+
+}
+   
+    nav a {
+        color: rgb(12, 0, 0);
+        padding: 10px 20px;
+        text-decoration: none;
+        text-align: right;
+        font-size: 18px;
+    }
+
+    nav a:hover {
+        background-color: #f57f17;
+        color: black;
+    }
+    
+   
+    /* Navigation Buttons */
+    .prev, .next {
+        cursor: pointer;
+        position: fixed;
+        top: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        color: rgb(192, 67, 67);
+        font-size: 18px;
+        border: none;
+        border-radius: 3px;
+        user-select: none;
+    }
+
+    .prev {
+        left: 0;
+    }
+
+    .next {
+        right: 0;
+    }
+ 
+
+ h2 {
+    margin: 0 0;
+
+}
+.book-table {
+    background-color: #f8f4f0; /* Button color */
+    color: black; /* Text color */
+    padding: 10px 20px; /* Padding for the button */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Transition effect */
+    align-items: flex-end;
+}
+
+.book-table:hover {
+    background-color: #d45d00; /* Darker shade on hover */
+}
+
+
+.about-section {
+    text-align: left;
+    padding: 40px 20px;
+    background-color: #ffffff;
+}
+
+.about-section h1{
+    text-align: center;
+    margin-top: 70px;
+    color: #f57f17;
+    font-size: xx-large;
+}
+
+.about-section h3 {
+    color: #0f0f0f;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+    
+}
+
+.about-content {
+    display: flex;
+    
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    text-align: left;
+    margin-left: 50px;
+}
+
+.about-text {
+    flex: 1;
+    max-width: 800px;
+    font-size: 1.2rem;
+    color: #333;
+    text-align: justify;
+    font-family: 'Gill Sans', cursive;
+    margin-top: auto;
+    padding: auto;
+}
+
+.about-image {
+    flex: 1;
+    max-width: 600px;
+}
+
+.about-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+        }
+        .testimonial {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 30%;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        .testimonial:hover {
+            transform: translateY(-10px);
+        }
+        .testimonial p {
+            font-size: 16px;
+            margin: 0 0 10px 0;
+        }
+        .author {
+            font-weight: bold;
+            text-align: right;
+            color: #555;
+        }
+        .testimonial:nth-child(2) {
+            background-color: #f6a02d; 
+            color: #ffffff;
+        }
+        .testimonial:nth-child(8) {
+            background-color: #4285f4; 
+            color: #ffffff;
+        }
+        .heading h2{
+            font-family: 'Gill Sans', cursive;
+            text-align: center;
+        }
+    </style>
+<body>
+  
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="1.html">Home</a>
+        <a href="menu section.html">Menu</a>
+        <a href="about us.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href= "gg1.html">Gallery</a>
+    <a href="book a table page.html" class="book-table">Book a Table</a>
+    
+    </nav>
+  <section class ="about us">
+    <div class="about-section">
+    <h1>___About Us___</h1>
+    </div>
+<div class=" about-content">
+    <div class="about-text">
+    <h1>Our Story</h1>
+    <p>In 2020, amidst the challenges of a global pandemic, our restaurant, "The Four Forks," was born from a passion for bringing people together through food. With a commitment to sustainability, we source local ingredients to create dishes that celebrate our community's rich culinary heritage, fostering connections and joy in every bite. Our journey began in a small kitchen, where our founder, inspired by family recipes and a love for cooking, decided to share this passion with the world. The name "The Four Forks" symbolizes the four pillars of our philosophy: quality, community, creativity, and sustainability.
+
+      As we opened our doors, we faced unprecedented times, but we adapted quickly. We introduced a takeout and delivery service, ensuring that our delicious meals could still reach our customers safely. Our menu features a blend of traditional and modern dishes, each crafted with care and attention to detail.
+      
+      We believe in the power of food to create memories and bring people together, even when they are apart. Our restaurant has become a gathering place for families, friends, and food lovers, where every meal is an opportunity to connect and celebrate life.
+      
+      In addition to our culinary offerings, we are dedicated to giving back to the community. We partner with local farms and artisans, supporting sustainable practices and promoting local businesses. Our commitment to the environment is reflected in our eco-friendly packaging and waste reduction initiatives.
+      
+      Join us at The Four Forks, where every dish tells a story, and every guest is part of our family. Together, we can create a brighter future, one meal at a time.
+      
+    </p>
+    </div>
+    <div class=" about-image">
+        <img src="photos/about us1.jpeg" height="300" width="270" alt="Restaurant Interior 1"> <img src="photos/about3.webp" height="300" width="300" alt="Restaurant Interior 2">
+        <img src="photos/ambi5.jpg" height="400" width="300" alt="Restaurant Interior 2">     <img src="photos/ambi4.jpg" height="400" width="290" alt="Restaurant Interior 2">
+       
+    </div>
+</div>
+</div>
+  </section>
+  <br><br><br><br><br>
+  <div class="heading">
+  <h2>OUR DEAR CUSTOMERS</h2>
+  <div class="container">
+    <div class="testimonial">
+        <p>"Great food. Good ambiance. Awesome music playlist. Simply loved it. Would rate it 11/10."</p>
+        <div class="author">- Vyomesh Mehta</div>
+    </div>
+    <div class="testimonial">
+        <p>"As a food enthusiast, I’m always on the lookout for unique dining experiences, and I must say that this restaurant exceeded my expectations. The menu featured a diverse selection, and I decided to try something unique."</p>
+        <div class="author">- Ayesha Shaikh</div>
+    </div>
+    <div class="testimonial">
+        <p>"I visited The Four forks yesterday with my friends, and it turned out to be the best decision. The service was prompt and courteous, making us feel very welcome."</p>
+        <div class="author">- Sanjay Kumar</div>
+    </div>
+    <div class="testimonial">
+        <p>" The four forks serves amazing food, service,ambience and a very warm environment it was a worthy experience."</p>
+        <div class="author">- Mohsin khan</div>
+    </div>
+    <div class="testimonial">
+        <p>"As a explorer I love to explore new places and it was a wonderful experience visiting The Four Forks.."</p>
+        <div class="author">- Kushak Kapoor</div>
+    </div>
+   
+</div>
+
+</body>
+    
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <div class="column">
+                <h4>Restaurant</h4>
+                <ul>
+                    <li><a href="1.html">Home</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="termsandconditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h4>Information</h4>
+                <ul>
+                    <!-- <li><a href="our team.html">Our Team</a></li> -->
+                    <li><a href="book a table page.html">Book a table</a></li>
+                    <li><a href="#">Special offers</a></li>
+                    <li><a href="about us.html">Our story</a></li>
+                </ul>
+            </div>
+        <div class="column">
+            <h4>Contact us</h4>
+            <ul>
+                <li>9779334680</li>
+                <li>triptipal1414@gmail.com</li>
+     </ul>
+        </div>
+        </div>
+    
+    <div class="footer-bottom">
+        <div class="connect">
+            <h4>Connect with Us</h4>
+            <div class="social-icons">
+                <a href="https://www.facebook.com" target="_blank">
+                    <span><i class="fab fa-facebook" style="font-size: 40px; color: #1877F2;background-color: white; border-radius: 50%;"></i></span></a>
+                    
+                    <a href="https://www.instagram.com">
+                    <span><i class="fab fa-instagram"style="font-size: 40px; color: #E1306C; background-color: white;"></i></span></a>
+                    <a href="https://wa.me/1234567890" target="_blank">
+                    <span><i class="fab fa-whatsapp" style="font-size: 40px; color: #25D366;background-color: white; border-radius: 50%;"></i></span></a>
+                </div>
+            </div>
+            <p>© 2020- 2025 the four forks.in. All Rights Reserved</p>
+        </div>
+    </footer>
+    
+
+</body>
+
+</html>
+
+  

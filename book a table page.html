@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>contact us</title>
+        <link rel="stylesheet" href="fstyle.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+        <style>
+            body {
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                margin: 0;
+                padding: 0;
+            }
+              /* Navigation Bar Styles */
+         
+       
+        .navbar {
+            display: flex;
+            justify-content: flex-end;
+            background-color: rgba(248, 148, 18, 0.877); 
+            backdrop-filter: blur(1px);
+             -webkit-backdrop-filter: blur(10px); 
+            position: fixed; 
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000; /*  above other elements */
+            padding: 10px 20px; /* Padding for navbar */
+            align-items: center;
+            height: 70px;
+ 
+}
+       
+        nav a {
+            color: rgb(12, 0, 0);
+            padding: 10px 20px;
+            text-decoration: none;
+            text-align: right;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: #d45d00;;
+            color: black;
+        }
+    
+        /* Navigation Buttons */
+        .prev, .next {
+            cursor: pointer;
+            position: fixed;
+            top: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: rgb(192, 67, 67);
+            font-size: 18px;
+            border: none;
+            border-radius: 3px;
+            user-select: none;
+        }
+
+        .prev {
+            left: 0;
+        }
+
+        .next {
+            right: 0;
+        }
+        .book-table {
+    background-color: #f8f4f0; /* Button color */
+    color: black; /* Text color */
+    padding: 10px 20px; /* Padding for the button */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Transition effect */
+    align-items: flex-end;
+}
+
+.book-table:hover {
+    background-color: #d45d00; /* Darker shade on hover */
+}
+        /* Image styling */
+        img {
+            max-width: 100%; 
+            height: 500;
+        }
+    
+            .page {
+                display: flex; /* Use flexbox for layout */
+                justify-content: space-between; /* Space between columns */
+            }
+            .content {
+                flex: 1; /* Allow content to take up available space */
+                margin-left: 100px; /* Add space between text and image */
+                margin-top: 120px;
+                text-align: justify;
+                margin-right:100px ;
+            }
+            .image {
+                flex: 1; /* Allow image to take up available space */
+            }
+            .image img {
+                max-width: 100%; /* Make image responsive */
+                height:750px; /* Maintain aspect ratio */
+            }
+            .title{
+                font-size:40px;
+                color: #d45d00;
+                text-align: justify;
+            }
+            .text{
+                font-size: large;
+                line-height: 2;
+                letter-spacing: 2;
+                font-family: 'Gill Sans', cursive;
+            }
+            .btn{
+                margin-top: 40px;
+                border: 2px solid black;
+                width:150px;
+                height: 50px;
+                outline:none;
+                background-color:#fff;
+                cursor: pointer;
+            }
+            .btn:hover{
+                background-color: #d45d00;
+                color: #fff;
+                border: none;
+            }
+            .modal {
+                display: none; /* Hidden by default */
+                position: fixed; /* Stay in place */
+                z-index: 1; /* Sit on top */
+                top: 50%; /* Vertically center the modal */
+                left: 50%; /* Horizontally center the modal */
+                transform: translate(-50%, -50%); /* Adjust for exact centering */
+                width: 80%; /* 80% of the screen width */
+                max-width: 500px; /* Max width of the modal */
+                height:500px; /* Height is adjusted automatically */
+                background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
+            }
+            .modal-content {
+                background-color: #fefefe;
+                padding: 20px;
+                border: 1px solid #888;
+                height:500px;
+                border-radius: 8px;
+                text-align: center;
+                color:#d45d00;
+            }
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+#bookingForm {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+        label {
+            font-size: 18px;
+            text-align: center;
+            width: 100%;
+            color: #000;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="time"],
+        input[type="number"] {
+            width: 50%;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-size: 18px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #d45d00;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 4px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #c44e00;
+        }
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+        </style>
+    </head>
+      <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="1.html">Home</a>
+        <a href="menu section.html">Menu</a>
+        <a href="about us.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href= "gg1.html">Gallery</a>
+    <a href="book a table page.html" class="book-table">Book a Table</a>
+    
+    </nav>
+    <div class="page">
+        <div class="content">
+           <h1 class="title">BOOK YOUR TABLE</h1>
+           <p class="text">
+            Welcome to The Four Forks, your destination for exceptional dining.
+             Our commitment to quality and service shines through in every dish we serve.
+             Whether you're in the mood for a hearty meal or a light bite, our diverse menu has you covered. 
+             Don’t miss out on a memorable dining experience—book your table now and let us delight your taste buds!
+            </p>
+            <button id="bookonlinebtn" class="btn" onclick="openModal()">BOOK ONLINE </button>
+<!-- Booking Modal -->
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>The Four Forks</h2>
+        <form id="bookingForm" action="book a table.php" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br><br>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required><br><br><br>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" required><br><br><br>
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests"  min="1" max="10" required><br><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</div>
+           </div>
+           <div class="image">
+            <img src="photos/1.avif">
+           </div>
+    </div>
+    <script>
+        // Function to open the modal
+        function openModal() {
+            document.getElementById("bookingModal").style.display = "block";
+            document.body.style.backgroundColor = "rgba(0, 0, 0, 0.3)";
+        }
+        setDateRestrictions();
+        // Function to close the modal
+        function closeModal() {
+            document.getElementById("bookingModal").style.display = "none";
+            document.body.style.backgroundColor = "#fff";
+        }
+
+        // Close modal if clicked outside the modal content
+        window.onclick = function(event) {
+            if (event.target == document.getElementById("bookingModal")) {
+                closeModal();
+            }
+        }
+            function setDateRestrictions() {
+            var today = new Date();
+            var maxDate = new Date();
+            maxDate.setDate(today.getDate() + 30); // 30 days from today
+
+            var minDate = today.toISOString().split('T')[0]; // Format as YYYY-MM-DD
+            var maxDateFormatted = maxDate.toISOString().split('T')[0]; // Format as YYYY-MM-DD
+
+            var dateInput = document.getElementById("date");
+            dateInput.setAttribute("min", minDate);
+            dateInput.setAttribute("max", maxDateFormatted);
+        }
+    </script>
+      <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <div class="column">
+                <h4>Restaurant</h4>
+                <ul>
+                    <li><a href="1.html">Home</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="termsandconditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="our team.html">Our Team</a></li>
+                    <li><a href="book a table page.html">Book a table</a></li>
+                    <li><a href="#">Special offers</a></li>
+                    <li><a href="about us.html">Our story</a></li>
+                </ul>
+            </div>
+        <div class="column">
+            <h4>Contact us</h4>
+            <ul>
+                <li>9307977206</li>
+                <li>kirandeep93079@gmail.com</li>
+     </ul>
+        </div>
+        </div>
+    
+    <div class="footer-bottom">
+        <div class="connect">
+            <h4>Connect with Us</h4>
+            <div class="social-icons">
+                <a href="https://www.facebook.com" target="_blank">
+                    <span><i class="fab fa-facebook" style="font-size: 40px; color: #1877F2;background-color: white; border-radius: 50%;"></i></span></a>
+                    
+                    <a href="https://www.instagram.com">
+                    <span><i class="fab fa-instagram"style="font-size: 40px; color: #E1306C; background-color: white;"></i></span></a>
+                    <a href="https://wa.me/1234567890" target="_blank">
+                    <span><i class="fab fa-whatsapp" style="font-size: 40px; color: #25D366;background-color: white; border-radius: 50%;"></i></span></a>
+                </div>
+            </div>
+            <p>© 2020- 2025 the four forks.in. All Rights Reserved</p>
+        </div>
+    </footer>
+    
+
+</body>
+
+</html>
+
+    </body>
+    </html>

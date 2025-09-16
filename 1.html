@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Name</title>
+        <link rel="stylesheet" href="fstyle.css">
+           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* Basic Styles for the Page */
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #faf6f6;
+            color: #333;
+        }
+
+        /* Navigation Bar Styles */
+         
+       
+        .navbar {
+            display: flex;
+            justify-content: flex-end;
+            background-color: rgb(248, 148, 18); 
+            backdrop-filter: blur(1px);
+             -webkit-backdrop-filter: blur(10px); 
+            position: fixed; 
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000; /*  above other elements */
+            padding: 10px 20px; /* Padding for navbar */
+            align-items: center;
+            height: 70px;
+ 
+}
+       
+        nav a {
+            color: rgb(12, 0, 0);
+            padding: 10px 20px;
+            text-decoration: none;
+            text-align: right;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: #d45d00;;
+            color: black;
+        }
+        
+        /* Slideshow Styles */
+        .slideshow-container {
+            position: relative;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .mySlides {
+            display: none;
+            width: 100%;
+            height: 100%;
+        }
+        /* Navigation Buttons */
+        .prev, .next {
+            cursor: pointer;
+            position: fixed;
+            top: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: rgb(192, 67, 67);
+            font-size: 18px;
+            border: none;
+            border-radius: 3px;
+            user-select: none;
+        }
+
+        .prev {
+            left: 0;
+        }
+
+        .next {
+            right: 0;
+        }
+        .book-table {
+    background-color: #f8f4f0; /* Button color */
+    color: black; /* Text color */
+    padding: 10px 20px; /* Padding for the button */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Transition effect */
+    align-items: flex-end;
+}
+
+.book-table:hover {
+    background-color: #d45d00; /* Darker shade on hover */
+}
+        /* Image styling */
+        img {
+            max-width: 100%; 
+            height: 500;
+        }
+        .rname img{
+            width: 100%;
+          
+        }
+    
+  
+        /* About Us Section */
+        .about-section {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #faf6f6;
+        }
+
+        
+        .about-section h1 {
+            color: #f57f17;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+
+        }
+        
+        .about-section h2 {
+            color: #080807;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            font-family: 'Gill Sans', cursive;
+
+        }
+        .about-text{
+            white-space: auto;
+            font-family: 'Gill Sans',  cursive;
+            font-size: larger;
+        }
+
+        .about-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            text-align: center;
+        }
+
+    .about-image {
+    margin: 10px; 
+}
+
+.about-img {
+    width: 300px; 
+    height: 200px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); 
+    transition: transform 0.3s; 
+}
+
+.about-img:hover {
+    transform: scale(1.05); 
+    
+}
+
+.text-box a{
+    list-style-type: none;
+    text-decoration: none;
+}
+.text-box a:link{
+    color:black;
+}
+.text-box a:visited{
+    color: white;
+}
+.text-box {
+    background-color: #f57f17; 
+   
+    padding: 20px; 
+    float:right;
+    
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); 
+    width: fit-content; 
+    text-decoration: none;
+}
+.text-box:hover{
+    transform: scale(1.05); 
+}
+
+.menu {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h3 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #f57f17;
+}
+h1{
+      font-family: 'Gill Sans',  cursive;
+      color: #000;
+}
+.dish {
+    display: inline-block;
+    width: 30%;
+    margin: 10px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.dish img {
+    width: 100%;
+    height: 500px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(231, 125, 4, 0.1);
+}
+
+.dish h2 {
+    font-size: 1.5em;
+    margin-top: 10px;
+    color: #333;
+    font-family: 'Gill Sans',  cursive;
+}
+
+.dish .description {
+    display: none;
+    font-size: 1em;
+    color: #666;
+    padding: 10px;
+    background-color: #f57f17;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 -4px 8px rgba(248, 241, 241, 0.1);
+}
+
+.dish:hover {
+    transform: scale(1.05);
+}
+
+.dish:hover .description {
+    display: block;
+    width: auto;
+} 
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="1.html">Home</a>
+        <a href="menu section.html">Menu</a>
+        <a href="about us.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href= "gg1.html">Gallery</a>
+    <a href="book a table page.html" class="book-table">Book a Table</a>
+    
+    </nav>
+    <!--Restraunt name-->
+    <section class="name">
+    <div class="rname">
+    <img src="photos/ff.svg" alt="fourforks">
+    </div>
+    </section>
+ <!-- Slideshow Section -->
+    <!-- <section class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="photos/1.avif" alt="Dish 1" width="1500" height="700">
+        </div>
+        <div class="mySlides fade">
+            <img src="photos/2.avif" alt="Dish 2" width="1500" height="700">
+        </div>
+        <div class="mySlides fade">
+            <img src="photos/3.avif" alt="Dish 3" width="1500" height="700">
+        </div>
+</section> -->
+
+    
+    <!-- About Us Section -->
+    <section class="about-section">
+        <h1>___About Us___</h1>
+        <h2>Welcome to TFF</h2>
+        <div class="about-text">
+            <p>Welcome to THE FOUR FORKS, where culinary passion meets exceptional service! Established in 2020, our restaurant has become a beloved destination for food enthusiasts seeking a unique dining experience. We pride ourselves on using only the freshest, locally sourced ingredients to create a diverse menu that celebrates both traditional and contemporary flavors. Our talented chefs are dedicated to crafting each dish with care and creativity, ensuring that every bite is a delight. Whether you're here for a casual meal with friends, a romantic dinner, or a special celebration, our warm and inviting atmosphere, combined with our attentive staff, guarantees a memorable experience. Join us at TFF and discover the perfect blend of taste, quality, and hospitality!</p>
+        </div><br><br><br><br>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="photos/ab1.avif" class="about-img" alt="About Image 1">
+            </div>
+            <div class="about-image">
+                <img src="photos/kitchen-731351_1920.jpg" class="about-img" alt="About Image 2">
+            </div>
+            
+            <div class="about-image">
+                <img src="photos/la-salut-Nikki-To.jpg" class="about-img" alt="About Image 4">
+            </div><br><br><br><br>
+           
+        </div>
+        <div class="text-box">
+            <a href="about us.html">Read more</a>
+        </div>
+    </section><br><br>
+    <!--menu section-->
+<section class="menu-section">
+    <div class="menu">
+        <h3>___Food menu___</h3>
+        <h1>SIGNATURE DISHES</h1>
+        <br>
+        <div class="dish" id="dish1">
+            <img src="photos/Hakka-Noodles-2-3.jpg" height="200" alt="Dish 1">
+            <h2>Hakka noodles</h2>
+            <p class="description">A delicious, mouth-watering dish made with fresh ingredients.</p>
+        </div>
+        <div class="dish" id="dish2">
+            <img src="photos/pizza.jpg"  height="200"alt="Dish 2">
+            <h2>Pepperoni pizza</h2>
+            <p class="description">A spicy and flavorful dish that brings bold tastes to the table.</p>
+        </div>
+        <div class="dish" id="dish3">
+            <img src="photos/ice cream 2.jpg" height="200" alt="Dish 3">
+            <h2>Brownie with Icecream </h2>
+            <p class="description">A sweet and comforting dish that's perfect for any occasion.</p>
+        </div>
+        <div class="dish" id="dish4">
+            <img src="photos/dumplings2.jpg"height="200" alt="Dish 3">
+            <h2>Dumplings</h2>
+            <p class="description">A dish consists of veggies of your choice that perfectly is a good starter.</p>
+        </div>
+        <div class="dish" id="dish5">
+            <img src="photos/pasta2.jpg"height="199" alt="Dish 3">
+            <h2>Penne pasta </h2>
+            <p class="description">A creamy and saucy penne pasta that melts in mouth..</p>
+        </div>
+        <div class="dish" id="dish6">
+            <img src="photos/coffee.jpg"height="200" alt="Dish 3">
+            <h2>Cold coffee </h2>
+            <p class="description">A sweet and comforting drink that's perfect for giving full energy</p>
+        </div>
+        <p font-size=30px>These are  our Signature Dishes.We serve good quality food and try to make our customer's experience worthy.You can also customize your fav drinks as per your need and liking.</p>
+    </div>
+</section><br>
+    <script>
+        // JavaScript for Slideshow functionality
+        let slideIndex = 0;
+
+        function showSlides() {
+            let slides = document.getElementsByClassName("mySlides");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 2000); 
+        }
+
+       
+    
+        showSlides();
+    </script>
+   <!-- Footer -->
+   <footer>
+    <div class="footer-links">
+        <div class="column">
+            <h4>Restaurant</h4>
+            <ul>
+                <li><a href="1.html">Home</a></li>
+                <li><a href="about us.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="termsandconditions.html">Terms & Conditions</a></li>
+            </ul>
+        </div>
+        <div class="column">
+            <h4>Information</h4>
+            <ul>
+                <!-- <li><a href="our team.html">Our Team</a></li> -->
+                <li><a href="book a table page.html">Book a table</a></li>
+                <li><a href="#">Special offers</a></li>
+                <li><a href="about us.html">Our story</a></li>
+            </ul>
+        </div>
+        <div class="column">
+            <h4>Contact us</h4>
+            <ul>
+                <li>9779334680</li>
+                <li>triptipal1414@gmail.com</li>
+     </ul>
+        </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="connect">
+                <h4>Connect with Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank">
+                    <span><i class="fab fa-facebook" style="font-size: 40px; color: white; border-radius: 50%;"></i></span></a>
+                    
+                    <a href="https://www.instagram.com">
+                    <span><i class="fab fa-instagram"style="font-size: 40px; color: white;"></i></span></a>
+                    <a href="https://wa.me/1234567890" target="_blank">
+                    <span><i class="fab fa-whatsapp" style="font-size: 40px; color: white; border-radius: 50%;"></i></span></a>
+                </div>
+            </div>
+
+
+            <p>© 2020- 2025 the four forks.in. All Rights Reserved</p>
+        </div>
+    </footer>
+    
+
+</body>
+
+</html>
